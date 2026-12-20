@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test'
 
 const users = [
-    {role:'FD',username:'iamfd',url:/frontdesk\/dashboard/},
+    {"role":"FD","username":"iamfd","url":/frontdesk\/dashboard/},
     {role:'SUP',username:'iamsup',url:/supervisor\/dashboard/},
     {role:'ENG',username:'iameng',url:/engineer\/dashboard/},
     {role:'QC',username:'iamqc',url:/qc\/dashboard/}
